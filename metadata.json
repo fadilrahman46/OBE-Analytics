@@ -1,0 +1,6 @@
+{
+  "name": "OBE Analytics — Kalkulator & Pemetaan CPMK–CPL",
+  "description": "Aplikasi web client-side untuk ekstraksi otomatis nilai OBE dari PDF, pemetaan interaktif CPMK ke CPL, dashboard visualisasi analitik real-time, dan ekspor laporan PDF tanpa penyimpanan server.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
